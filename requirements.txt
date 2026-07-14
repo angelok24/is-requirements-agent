@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+openai
+qdrant-client
+numpy
+python-docx
+python-dotenv
+httpx[socks]
