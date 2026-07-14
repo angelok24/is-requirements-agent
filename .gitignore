@@ -1,0 +1,39 @@
+# === Секреты ===
+.env
+*.key
+
+# === Векторная БД и данные требований (корпоративные — не публикуются) ===
+qdrant_storage/
+docs/
+_knowledge/
+
+# === Модели, БД сессий, результаты ===
+models/
+sessions.db
+*.db
+checkpoints/
+result_*.json
+models_list.json
+*.pkl
+
+# === Python ===
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# === Frontend ===
+web/frontend/node_modules/
+web/static/
+
+# === Логи / прочее ===
+logs/
+nohup.out
+.claude/
+
+# === ОС / IDE ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
